@@ -11,3 +11,4 @@ Small Python projects I built while learning Python.
 - `grades_analysis.py` — Enter grades until -1, then save average, highest, and lowest to `grades.txt`.
 - `task_list.py` — Enter tasks until done, then save the list and count to `tasks.txt`.
 - `inventory.py` — Sell or buy a product to update its stock, then save the stock report to `stock.txt`.
+- `discount.py` — Calculate the final price after a percentage discount, then save a report to `discount.txt`.
